@@ -1,0 +1,25 @@
+{
+  "FolderOrderSettings":[
+    {"name":"interactables","order":3,"path":"folders/interactables.yy",},
+    {"name":"player animations","order":1,"path":"folders/player animations.yy",},
+    {"name":"tiles","order":2,"path":"folders/tiles.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Player","order":4,"path":"objects/Player/Player.yy",},
+    {"name":"player_downL","order":1,"path":"sprites/player_downL/player_downL.yy",},
+    {"name":"player_downR","order":2,"path":"sprites/player_downR/player_downR.yy",},
+    {"name":"player_front","order":3,"path":"sprites/player_front/player_front.yy",},
+    {"name":"player_left","order":4,"path":"sprites/player_left/player_left.yy",},
+    {"name":"player_right","order":5,"path":"sprites/player_right/player_right.yy",},
+    {"name":"player_up","order":6,"path":"sprites/player_up/player_up.yy",},
+    {"name":"player_upL","order":7,"path":"sprites/player_upL/player_upL.yy",},
+    {"name":"player_upR","order":8,"path":"sprites/player_upR/player_upR.yy",},
+    {"name":"tile_broken","order":1,"path":"sprites/tile_broken/tile_broken.yy",},
+    {"name":"tile_decrepit","order":2,"path":"sprites/tile_decrepit/tile_decrepit.yy",},
+    {"name":"tile_dmgd","order":3,"path":"sprites/tile_dmgd/tile_dmgd.yy",},
+    {"name":"tile_pristine","order":4,"path":"sprites/tile_pristine/tile_pristine.yy",},
+    {"name":"tileset_1_Sheet","order":5,"path":"sprites/tileset_1_Sheet/tileset_1_Sheet.yy",},
+    {"name":"TileSet1","order":9,"path":"tilesets/TileSet1/TileSet1.yy",},
+    {"name":"TileSet2","order":5,"path":"tilesets/TileSet2/TileSet2.yy",},
+  ],
+}
